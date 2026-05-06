@@ -1,23 +1,29 @@
 {
-  "name": "api-parcelles",
-  "version": "1.0.0",
-  "description": "api-parcelles",
-  "homepage": "https://github.com/AudeCharrier/api-parcelles#readme",
-  "bugs": {
-    "url": "https://github.com/AudeCharrier/api-parcelles/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/AudeCharrier/api-parcelles.git"
-  },
-  "license": "ISC",
-  "author": "",
-  "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "dependencies": {
-    "express": "^5.2.1"
-  }
+	"name": "api-parcelles",
+	"version": "1.0.0",
+	"description": "api-parcelles",
+	"homepage": "https://github.com/AudeCharrier/api-parcelles#readme",
+	"bugs": {
+		"url": "https://github.com/AudeCharrier/api-parcelles/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/AudeCharrier/api-parcelles.git"
+	},
+	"license": "ISC",
+	"author": "",
+	"type": "commonjs",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"dev": "nodemon index.js"
+	},
+	"dependencies": {
+		"cors": "^2.8.6",
+		"dotenv": "^17.4.2",
+		"express": "^5.2.1"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.14"
+	}
 }
